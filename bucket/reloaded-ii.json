@@ -1,11 +1,11 @@
 {
-    "version": "1.32.0",
+    "version": "1.32.1",
     "description": "Universal .NET Core powered modding framework for any native game",
     "homepage": "https://github.com/Reloaded-Project/Reloaded-II",
     "license": "GPL-3.0-only",
     "notes": "Requires .NET 9 Desktop Runtime",
-    "url": "https://github.com/Reloaded-Project/Reloaded-II/releases/download/1.32.0/Release.zip",
-    "hash": "68a7018c142443a0ccbd925315742c09ea6f1ede709b333e96f5bffb3aab2da3",
+    "url": "https://github.com/Reloaded-Project/Reloaded-II/releases/download/1.32.1/Release.zip",
+    "hash": "2f285607c44b7e7b05bdaf4e6799ff95b26358ea8e5492b428b59e23e81546c4",
     "architecture": {
         "64bit": {
             "shortcuts": [
